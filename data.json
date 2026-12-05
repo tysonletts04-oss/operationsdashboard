@@ -1,8 +1,8 @@
 {
  "meta": {
-  "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-04T22:02:09+00:00",
-  "windows": "daily = 3 Dec · WTD = 30 Nov–3 Dec · MTD = 1–3 Dec",
+  "reportDate": "2026-12-04",
+  "generatedAt": "2026-12-05T21:17:52+00:00",
+  "windows": "daily = 4 Dec · WTD = 30 Nov–4 Dec · MTD = 1–4 Dec",
   "venues": 27,
   "sources": {
    "Sales": "snapshot",
@@ -27,29 +27,29 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 19315,
+     "actual": 21447,
      "budget": null
     },
     "labour": {
-     "pct": 16.4,
+     "pct": 15.1,
      "budgetPct": null
     },
     "policies": 90.8,
-    "comms": 66.9,
+    "comms": 67.8,
     "training": 87.5
    },
    "Erina Fair": {
     "hopperTemps": 2,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 3,
     "sales": {
-     "actual": 12244,
+     "actual": 13145,
      "budget": null
     },
-    "policies": 95.2,
-    "comms": 73.8,
-    "training": 91.4
+    "policies": 93.2,
+    "comms": 73.5,
+    "training": 91.1
    },
    "Barangaroo": {
     "hopperTemps": 4,
@@ -57,28 +57,28 @@
     "correctiveA": "ok",
     "reviews": 10,
     "sales": {
-     "actual": 18235,
+     "actual": 19600,
      "budget": null
     },
     "labour": {
-     "pct": 15.4,
+     "pct": 15.3,
      "budgetPct": null
     },
-    "policies": 92.1,
-    "comms": 64.6,
+    "policies": 92.4,
+    "comms": 65.7,
     "training": 81.1
    },
    "Wollongong": {
     "hopperTemps": 3,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 0,
+    "reviews": 1,
     "sales": {
-     "actual": 14170,
+     "actual": 16009,
      "budget": null
     },
-    "policies": 92.1,
-    "comms": 66.0,
+    "policies": 92.6,
+    "comms": 67.2,
     "training": 77.2
    },
    "Charlestown": {
@@ -87,11 +87,11 @@
     "correctiveA": "none",
     "reviews": 3,
     "sales": {
-     "actual": 11453,
+     "actual": 11717,
      "budget": null
     },
-    "policies": 93.9,
-    "comms": 69.6,
+    "policies": 94.2,
+    "comms": 72.6,
     "training": 88.9
    },
    "Rouse Hill": {
@@ -100,32 +100,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 15108,
+     "actual": 16656,
      "budget": null
     },
     "labour": {
-     "pct": 17.0,
+     "pct": 16.8,
      "budgetPct": null
     },
-    "policies": 92.0,
-    "comms": 70.0,
-    "training": 87.9
+    "policies": 92.7,
+    "comms": 72.0,
+    "training": 88.1
    },
    "Circular Quay": {
     "hopperTemps": 4,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 23,
     "sales": {
-     "actual": 13875,
+     "actual": 15136,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
     "policies": 98.7,
-    "comms": 80.3,
+    "comms": 82.8,
     "training": 87.8
    },
    "Macquarie": {
@@ -134,49 +134,49 @@
     "correctiveA": "ok",
     "reviews": 0,
     "sales": {
-     "actual": 10981,
+     "actual": 12550,
      "budget": null
     },
     "labour": {
-     "pct": 12.9,
+     "pct": 11.8,
      "budgetPct": null
     },
     "policies": 97.5,
-    "comms": 67.9,
+    "comms": 71.0,
     "training": 88.9
    },
    "Castle Towers": {
     "hopperTemps": 3,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 6,
     "sales": {
-     "actual": 10519,
+     "actual": 12193,
      "budget": null
     },
     "labour": {
-     "pct": 20.3,
+     "pct": 17.8,
      "budgetPct": null
     },
     "policies": 97.0,
-    "comms": 69.3,
+    "comms": 70.7,
     "training": 90.6
    },
    "Burwood": {
     "hopperTemps": 4,
     "calibrations": "complete",
     "correctiveA": "ok",
-    "reviews": 13,
+    "reviews": 18,
     "sales": {
-     "actual": 10953,
+     "actual": 13065,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 14.3,
      "budgetPct": null
     },
-    "policies": 96.9,
-    "comms": 69.2,
+    "policies": 97.9,
+    "comms": 72.4,
     "training": 91.9
    },
    "Penrith": {
@@ -185,16 +185,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 11436,
+     "actual": 11421,
      "budget": null
     },
     "labour": {
-     "pct": 17.2,
+     "pct": 16.0,
      "budgetPct": null
     },
-    "policies": 94.8,
-    "comms": 69.4,
-    "training": 90.3
+    "policies": 94.6,
+    "comms": 70.0,
+    "training": 89.8
    },
    "Manly": {
     "hopperTemps": 3,
@@ -202,15 +202,15 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 16413,
+     "actual": 17778,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
-    "policies": 93.4,
-    "comms": 63.9,
+    "policies": 93.8,
+    "comms": 65.5,
     "training": 80.9
    },
    "Chatswood": {
@@ -219,15 +219,15 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 11444,
+     "actual": 11290,
      "budget": null
     },
     "labour": {
-     "pct": 16.9,
+     "pct": 16.2,
      "budgetPct": null
     },
     "policies": 91.6,
-    "comms": 58.4,
+    "comms": 59.1,
     "training": 79.9
    },
    "Cronulla": {
@@ -236,50 +236,50 @@
     "correctiveA": "none",
     "reviews": 20,
     "sales": {
-     "actual": 12748,
+     "actual": 16914,
      "budget": null
     },
     "labour": {
-     "pct": 14.4,
+     "pct": 13.3,
      "budgetPct": null
     },
     "policies": 89.0,
-    "comms": 47.7,
-    "training": 76.2
+    "comms": 48.5,
+    "training": 76.5
    },
    "Newtown": {
     "hopperTemps": 4,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 10,
+    "reviews": 18,
     "sales": {
-     "actual": 8662,
+     "actual": 10058,
      "budget": null
     },
     "labour": {
-     "pct": 24.1,
+     "pct": 22.7,
      "budgetPct": null
     },
     "policies": 96.4,
-    "comms": 73.3,
+    "comms": 74.7,
     "training": 85.1
    },
    "Bondi": {
     "hopperTemps": 3,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 22,
     "sales": {
-     "actual": 13326,
+     "actual": 15146,
      "budget": null
     },
     "labour": {
-     "pct": 18.0,
+     "pct": 17.8,
      "budgetPct": null
     },
-    "policies": 92.2,
-    "comms": 36.9,
-    "training": 70.1
+    "policies": 92.4,
+    "comms": 39.5,
+    "training": 71.2
    },
    "Coogee": {
     "hopperTemps": 3,
@@ -287,32 +287,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 15626,
+     "actual": 17805,
      "budget": null
     },
     "labour": {
-     "pct": 15.8,
+     "pct": 15.0,
      "budgetPct": null
     },
     "policies": 95.5,
-    "comms": 70.1,
+    "comms": 72.5,
     "training": 90.1
    },
    "Surry Hills": {
     "hopperTemps": 3,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 5,
+    "reviews": 8,
     "sales": {
-     "actual": 8544,
+     "actual": 10354,
      "budget": null
     },
     "labour": {
-     "pct": 17.1,
+     "pct": 18.0,
      "budgetPct": null
     },
     "policies": 89.2,
-    "comms": 54.5,
+    "comms": 56.2,
     "training": 77.3
    },
    "Top Ryde": {
@@ -321,15 +321,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 6710,
+     "actual": 8357,
      "budget": null
     },
     "labour": {
-     "pct": 17.6,
+     "pct": 16.7,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.4,
+    "comms": 78.6,
     "training": 89.4
    },
    "Randwick": {
@@ -338,16 +338,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 7425,
+     "actual": 9231,
      "budget": null
     },
     "labour": {
-     "pct": 18.3,
+     "pct": 17.3,
      "budgetPct": null
     },
-    "policies": 91.0,
-    "comms": 56.1,
-    "training": 76.3
+    "policies": 93.4,
+    "comms": 58.5,
+    "training": 75.3
    },
    "Bondi Junction": {
     "hopperTemps": 3,
@@ -355,15 +355,15 @@
     "correctiveA": "none",
     "reviews": 1,
     "sales": {
-     "actual": 6492,
+     "actual": 8653,
      "budget": null
     },
     "labour": {
-     "pct": 16.8,
+     "pct": 16.1,
      "budgetPct": null
     },
     "policies": 98.5,
-    "comms": 64.3,
+    "comms": 64.8,
     "training": 81.1
    },
    "Lane Cove": {
@@ -372,15 +372,15 @@
     "correctiveA": "none",
     "reviews": 5,
     "sales": {
-     "actual": 5649,
+     "actual": 7027,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 15.7,
      "budgetPct": null
     },
-    "policies": 95.6,
-    "comms": 66.7,
+    "policies": 96.2,
+    "comms": 68.3,
     "training": 82.6
    },
    "Double Bay": {
@@ -389,15 +389,15 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 6565,
+     "actual": 9277,
      "budget": null
     },
     "labour": {
-     "pct": 17.5,
+     "pct": 15.8,
      "budgetPct": null
     },
     "policies": 97.6,
-    "comms": 57.6,
+    "comms": 59.6,
     "training": 73.6
    },
    "Chippendale": {
@@ -406,15 +406,15 @@
     "correctiveA": "none",
     "reviews": 23,
     "sales": {
-     "actual": 6334,
+     "actual": 6504,
      "budget": null
     },
     "labour": {
-     "pct": 21.8,
+     "pct": 19.6,
      "budgetPct": null
     },
-    "policies": 89.5,
-    "comms": 57.2,
+    "policies": 89.9,
+    "comms": 58.6,
     "training": 81.6
    },
    "Crows Nest": {
@@ -423,16 +423,16 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 7143,
+     "actual": 8947,
      "budget": null
     },
     "labour": {
-     "pct": 19.6,
+     "pct": 17.5,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.5,
-    "training": 88.2
+    "comms": 79.2,
+    "training": 89.4
    },
    "Fish Market": {
     "hopperTemps": 4,
@@ -440,15 +440,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 3293,
+     "actual": 4438,
      "budget": null
     },
     "labour": {
-     "pct": 30.1,
+     "pct": 31.0,
      "budgetPct": null
     },
     "policies": 93.1,
-    "comms": 52.0,
+    "comms": 52.8,
     "training": 67.7
    },
    "Green Hills": {
@@ -457,11 +457,11 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 10729,
+     "actual": 9634,
      "budget": null
     },
     "policies": 96.1,
-    "comms": 74.0,
+    "comms": 79.0,
     "training": 90.1
    }
   },
@@ -472,29 +472,29 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 67698,
+     "actual": 89145,
      "budget": null
     },
     "labour": {
-     "pct": 16.4,
+     "pct": 15.1,
      "budgetPct": null
     },
     "policies": 90.8,
-    "comms": 66.9,
+    "comms": 67.8,
     "training": 87.5
    },
    "Erina Fair": {
     "hopperTemps": 17,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 3,
     "sales": {
-     "actual": 34603,
+     "actual": 47749,
      "budget": null
     },
-    "policies": 95.2,
-    "comms": 73.8,
-    "training": 91.4
+    "policies": 93.2,
+    "comms": 73.5,
+    "training": 91.1
    },
    "Barangaroo": {
     "hopperTemps": 28,
@@ -502,28 +502,28 @@
     "correctiveA": "ok",
     "reviews": 10,
     "sales": {
-     "actual": 54888,
+     "actual": 74488,
      "budget": null
     },
     "labour": {
-     "pct": 15.4,
+     "pct": 15.3,
      "budgetPct": null
     },
-    "policies": 92.1,
-    "comms": 64.6,
+    "policies": 92.4,
+    "comms": 65.7,
     "training": 81.1
    },
    "Wollongong": {
     "hopperTemps": 21,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 0,
+    "reviews": 1,
     "sales": {
-     "actual": 40579,
+     "actual": 56589,
      "budget": null
     },
-    "policies": 92.1,
-    "comms": 66.0,
+    "policies": 92.6,
+    "comms": 67.2,
     "training": 77.2
    },
    "Charlestown": {
@@ -532,11 +532,11 @@
     "correctiveA": "none",
     "reviews": 3,
     "sales": {
-     "actual": 32747,
+     "actual": 44464,
      "budget": null
     },
-    "policies": 93.9,
-    "comms": 69.6,
+    "policies": 94.2,
+    "comms": 72.6,
     "training": 88.9
    },
    "Rouse Hill": {
@@ -545,32 +545,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 44929,
+     "actual": 61585,
      "budget": null
     },
     "labour": {
-     "pct": 17.0,
+     "pct": 16.8,
      "budgetPct": null
     },
-    "policies": 92.0,
-    "comms": 70.0,
-    "training": 87.9
+    "policies": 92.7,
+    "comms": 72.0,
+    "training": 88.1
    },
    "Circular Quay": {
     "hopperTemps": 28,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 23,
     "sales": {
-     "actual": 51740,
+     "actual": 66876,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
     "policies": 98.7,
-    "comms": 80.3,
+    "comms": 82.8,
     "training": 87.8
    },
    "Macquarie": {
@@ -579,49 +579,49 @@
     "correctiveA": "ok",
     "reviews": 0,
     "sales": {
-     "actual": 34222,
+     "actual": 46772,
      "budget": null
     },
     "labour": {
-     "pct": 12.9,
+     "pct": 11.8,
      "budgetPct": null
     },
     "policies": 97.5,
-    "comms": 67.9,
+    "comms": 71.0,
     "training": 88.9
    },
    "Castle Towers": {
     "hopperTemps": 20,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 6,
     "sales": {
-     "actual": 28726,
+     "actual": 40919,
      "budget": null
     },
     "labour": {
-     "pct": 20.3,
+     "pct": 17.8,
      "budgetPct": null
     },
     "policies": 97.0,
-    "comms": 69.3,
+    "comms": 70.7,
     "training": 90.6
    },
    "Burwood": {
     "hopperTemps": 28,
     "calibrations": "complete",
     "correctiveA": "ok",
-    "reviews": 13,
+    "reviews": 18,
     "sales": {
-     "actual": 35687,
+     "actual": 48752,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 14.3,
      "budgetPct": null
     },
-    "policies": 96.9,
-    "comms": 69.2,
+    "policies": 97.9,
+    "comms": 72.4,
     "training": 91.9
    },
    "Penrith": {
@@ -630,16 +630,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 31862,
+     "actual": 43283,
      "budget": null
     },
     "labour": {
-     "pct": 17.2,
+     "pct": 16.0,
      "budgetPct": null
     },
-    "policies": 94.8,
-    "comms": 69.4,
-    "training": 90.3
+    "policies": 94.6,
+    "comms": 70.0,
+    "training": 89.8
    },
    "Manly": {
     "hopperTemps": 20,
@@ -647,15 +647,15 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 50619,
+     "actual": 68397,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
-    "policies": 93.4,
-    "comms": 63.9,
+    "policies": 93.8,
+    "comms": 65.5,
     "training": 80.9
    },
    "Chatswood": {
@@ -664,15 +664,15 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 32229,
+     "actual": 43518,
      "budget": null
     },
     "labour": {
-     "pct": 16.9,
+     "pct": 16.2,
      "budgetPct": null
     },
     "policies": 91.6,
-    "comms": 58.4,
+    "comms": 59.1,
     "training": 79.9
    },
    "Cronulla": {
@@ -681,50 +681,50 @@
     "correctiveA": "none",
     "reviews": 20,
     "sales": {
-     "actual": 34266,
+     "actual": 51179,
      "budget": null
     },
     "labour": {
-     "pct": 14.4,
+     "pct": 13.3,
      "budgetPct": null
     },
     "policies": 89.0,
-    "comms": 47.7,
-    "training": 76.2
+    "comms": 48.5,
+    "training": 76.5
    },
    "Newtown": {
     "hopperTemps": 27,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 10,
+    "reviews": 18,
     "sales": {
-     "actual": 30452,
+     "actual": 40510,
      "budget": null
     },
     "labour": {
-     "pct": 24.1,
+     "pct": 22.7,
      "budgetPct": null
     },
     "policies": 96.4,
-    "comms": 73.3,
+    "comms": 74.7,
     "training": 85.1
    },
    "Bondi": {
     "hopperTemps": 20,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 22,
     "sales": {
-     "actual": 45169,
+     "actual": 60315,
      "budget": null
     },
     "labour": {
-     "pct": 18.0,
+     "pct": 17.8,
      "budgetPct": null
     },
-    "policies": 92.2,
-    "comms": 36.9,
-    "training": 70.1
+    "policies": 92.4,
+    "comms": 39.5,
+    "training": 71.2
    },
    "Coogee": {
     "hopperTemps": 23,
@@ -732,32 +732,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 47204,
+     "actual": 65008,
      "budget": null
     },
     "labour": {
-     "pct": 15.8,
+     "pct": 15.0,
      "budgetPct": null
     },
     "policies": 95.5,
-    "comms": 70.1,
+    "comms": 72.5,
     "training": 90.1
    },
    "Surry Hills": {
     "hopperTemps": 21,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 5,
+    "reviews": 8,
     "sales": {
-     "actual": 28221,
+     "actual": 38575,
      "budget": null
     },
     "labour": {
-     "pct": 17.1,
+     "pct": 18.0,
      "budgetPct": null
     },
     "policies": 89.2,
-    "comms": 54.5,
+    "comms": 56.2,
     "training": 77.3
    },
    "Top Ryde": {
@@ -766,15 +766,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 18599,
+     "actual": 26955,
      "budget": null
     },
     "labour": {
-     "pct": 17.6,
+     "pct": 16.7,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.4,
+    "comms": 78.6,
     "training": 89.4
    },
    "Randwick": {
@@ -783,16 +783,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 24161,
+     "actual": 33392,
      "budget": null
     },
     "labour": {
-     "pct": 18.3,
+     "pct": 17.3,
      "budgetPct": null
     },
-    "policies": 91.0,
-    "comms": 56.1,
-    "training": 76.3
+    "policies": 93.4,
+    "comms": 58.5,
+    "training": 75.3
    },
    "Bondi Junction": {
     "hopperTemps": 21,
@@ -800,15 +800,15 @@
     "correctiveA": "none",
     "reviews": 1,
     "sales": {
-     "actual": 22555,
+     "actual": 31208,
      "budget": null
     },
     "labour": {
-     "pct": 16.8,
+     "pct": 16.1,
      "budgetPct": null
     },
     "policies": 98.5,
-    "comms": 64.3,
+    "comms": 64.8,
     "training": 81.1
    },
    "Lane Cove": {
@@ -817,15 +817,15 @@
     "correctiveA": "none",
     "reviews": 5,
     "sales": {
-     "actual": 17375,
+     "actual": 24403,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 15.7,
      "budgetPct": null
     },
-    "policies": 95.6,
-    "comms": 66.7,
+    "policies": 96.2,
+    "comms": 68.3,
     "training": 82.6
    },
    "Double Bay": {
@@ -834,15 +834,15 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 21667,
+     "actual": 30944,
      "budget": null
     },
     "labour": {
-     "pct": 17.5,
+     "pct": 15.8,
      "budgetPct": null
     },
     "policies": 97.6,
-    "comms": 57.6,
+    "comms": 59.6,
     "training": 73.6
    },
    "Chippendale": {
@@ -851,15 +851,15 @@
     "correctiveA": "none",
     "reviews": 23,
     "sales": {
-     "actual": 21204,
+     "actual": 27708,
      "budget": null
     },
     "labour": {
-     "pct": 21.8,
+     "pct": 19.6,
      "budgetPct": null
     },
-    "policies": 89.5,
-    "comms": 57.2,
+    "policies": 89.9,
+    "comms": 58.6,
     "training": 81.6
    },
    "Crows Nest": {
@@ -868,16 +868,16 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 21985,
+     "actual": 30932,
      "budget": null
     },
     "labour": {
-     "pct": 19.6,
+     "pct": 17.5,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.5,
-    "training": 88.2
+    "comms": 79.2,
+    "training": 89.4
    },
    "Fish Market": {
     "hopperTemps": 27,
@@ -885,15 +885,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 12300,
+     "actual": 16739,
      "budget": null
     },
     "labour": {
-     "pct": 30.1,
+     "pct": 31.0,
      "budgetPct": null
     },
     "policies": 93.1,
-    "comms": 52.0,
+    "comms": 52.8,
     "training": 67.7
    },
    "Green Hills": {
@@ -902,11 +902,11 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 29015,
+     "actual": 38649,
      "budget": null
     },
     "policies": 96.1,
-    "comms": 74.0,
+    "comms": 79.0,
     "training": 90.1
    }
   },
@@ -917,29 +917,29 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 52178,
+     "actual": 73625,
      "budget": null
     },
     "labour": {
-     "pct": 16.4,
+     "pct": 15.1,
      "budgetPct": null
     },
     "policies": 90.8,
-    "comms": 66.9,
+    "comms": 67.8,
     "training": 87.5
    },
    "Erina Fair": {
     "hopperTemps": 17,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 3,
     "sales": {
-     "actual": 27882,
+     "actual": 41028,
      "budget": null
     },
-    "policies": 95.2,
-    "comms": 73.8,
-    "training": 91.4
+    "policies": 93.2,
+    "comms": 73.5,
+    "training": 91.1
    },
    "Barangaroo": {
     "hopperTemps": 28,
@@ -947,28 +947,28 @@
     "correctiveA": "ok",
     "reviews": 10,
     "sales": {
-     "actual": 44741,
+     "actual": 64341,
      "budget": null
     },
     "labour": {
-     "pct": 15.4,
+     "pct": 15.3,
      "budgetPct": null
     },
-    "policies": 92.1,
-    "comms": 64.6,
+    "policies": 92.4,
+    "comms": 65.7,
     "training": 81.1
    },
    "Wollongong": {
     "hopperTemps": 21,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 0,
+    "reviews": 1,
     "sales": {
-     "actual": 33705,
+     "actual": 49714,
      "budget": null
     },
-    "policies": 92.1,
-    "comms": 66.0,
+    "policies": 92.6,
+    "comms": 67.2,
     "training": 77.2
    },
    "Charlestown": {
@@ -977,11 +977,11 @@
     "correctiveA": "none",
     "reviews": 3,
     "sales": {
-     "actual": 26375,
+     "actual": 38092,
      "budget": null
     },
-    "policies": 93.9,
-    "comms": 69.6,
+    "policies": 94.2,
+    "comms": 72.6,
     "training": 88.9
    },
    "Rouse Hill": {
@@ -990,32 +990,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 36729,
+     "actual": 53386,
      "budget": null
     },
     "labour": {
-     "pct": 17.0,
+     "pct": 16.8,
      "budgetPct": null
     },
-    "policies": 92.0,
-    "comms": 70.0,
-    "training": 87.9
+    "policies": 92.7,
+    "comms": 72.0,
+    "training": 88.1
    },
    "Circular Quay": {
     "hopperTemps": 28,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 23,
     "sales": {
-     "actual": 40315,
+     "actual": 55451,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
     "policies": 98.7,
-    "comms": 80.3,
+    "comms": 82.8,
     "training": 87.8
    },
    "Macquarie": {
@@ -1024,49 +1024,49 @@
     "correctiveA": "ok",
     "reviews": 0,
     "sales": {
-     "actual": 27315,
+     "actual": 39865,
      "budget": null
     },
     "labour": {
-     "pct": 12.9,
+     "pct": 11.8,
      "budgetPct": null
     },
     "policies": 97.5,
-    "comms": 67.9,
+    "comms": 71.0,
     "training": 88.9
    },
    "Castle Towers": {
     "hopperTemps": 20,
     "calibrations": "missed",
     "correctiveA": "none",
-    "reviews": 2,
+    "reviews": 6,
     "sales": {
-     "actual": 22992,
+     "actual": 35184,
      "budget": null
     },
     "labour": {
-     "pct": 20.3,
+     "pct": 17.8,
      "budgetPct": null
     },
     "policies": 97.0,
-    "comms": 69.3,
+    "comms": 70.7,
     "training": 90.6
    },
    "Burwood": {
     "hopperTemps": 28,
     "calibrations": "complete",
     "correctiveA": "ok",
-    "reviews": 13,
+    "reviews": 18,
     "sales": {
-     "actual": 28478,
+     "actual": 41542,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 14.3,
      "budgetPct": null
     },
-    "policies": 96.9,
-    "comms": 69.2,
+    "policies": 97.9,
+    "comms": 72.4,
     "training": 91.9
    },
    "Penrith": {
@@ -1075,16 +1075,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 25765,
+     "actual": 37186,
      "budget": null
     },
     "labour": {
-     "pct": 17.2,
+     "pct": 16.0,
      "budgetPct": null
     },
-    "policies": 94.8,
-    "comms": 69.4,
-    "training": 90.3
+    "policies": 94.6,
+    "comms": 70.0,
+    "training": 89.8
    },
    "Manly": {
     "hopperTemps": 20,
@@ -1092,15 +1092,15 @@
     "correctiveA": "none",
     "reviews": 7,
     "sales": {
-     "actual": 41823,
+     "actual": 59601,
      "budget": null
     },
     "labour": {
-     "pct": 13.5,
+     "pct": 13.7,
      "budgetPct": null
     },
-    "policies": 93.4,
-    "comms": 63.9,
+    "policies": 93.8,
+    "comms": 65.5,
     "training": 80.9
    },
    "Chatswood": {
@@ -1109,15 +1109,15 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 25961,
+     "actual": 37251,
      "budget": null
     },
     "labour": {
-     "pct": 16.9,
+     "pct": 16.2,
      "budgetPct": null
     },
     "policies": 91.6,
-    "comms": 58.4,
+    "comms": 59.1,
     "training": 79.9
    },
    "Cronulla": {
@@ -1126,50 +1126,50 @@
     "correctiveA": "none",
     "reviews": 20,
     "sales": {
-     "actual": 29590,
+     "actual": 46504,
      "budget": null
     },
     "labour": {
-     "pct": 14.4,
+     "pct": 13.3,
      "budgetPct": null
     },
     "policies": 89.0,
-    "comms": 47.7,
-    "training": 76.2
+    "comms": 48.5,
+    "training": 76.5
    },
    "Newtown": {
     "hopperTemps": 27,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 10,
+    "reviews": 18,
     "sales": {
-     "actual": 24264,
+     "actual": 34322,
      "budget": null
     },
     "labour": {
-     "pct": 24.1,
+     "pct": 22.7,
      "budgetPct": null
     },
     "policies": 96.4,
-    "comms": 73.3,
+    "comms": 74.7,
     "training": 85.1
    },
    "Bondi": {
     "hopperTemps": 20,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 21,
+    "reviews": 22,
     "sales": {
-     "actual": 36166,
+     "actual": 51312,
      "budget": null
     },
     "labour": {
-     "pct": 18.0,
+     "pct": 17.8,
      "budgetPct": null
     },
-    "policies": 92.2,
-    "comms": 36.9,
-    "training": 70.1
+    "policies": 92.4,
+    "comms": 39.5,
+    "training": 71.2
    },
    "Coogee": {
     "hopperTemps": 23,
@@ -1177,32 +1177,32 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 38856,
+     "actual": 56661,
      "budget": null
     },
     "labour": {
-     "pct": 15.8,
+     "pct": 15.0,
      "budgetPct": null
     },
     "policies": 95.5,
-    "comms": 70.1,
+    "comms": 72.5,
     "training": 90.1
    },
    "Surry Hills": {
     "hopperTemps": 21,
     "calibrations": "complete",
     "correctiveA": "none",
-    "reviews": 5,
+    "reviews": 8,
     "sales": {
-     "actual": 22203,
+     "actual": 32557,
      "budget": null
     },
     "labour": {
-     "pct": 17.1,
+     "pct": 18.0,
      "budgetPct": null
     },
     "policies": 89.2,
-    "comms": 54.5,
+    "comms": 56.2,
     "training": 77.3
    },
    "Top Ryde": {
@@ -1211,15 +1211,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 15292,
+     "actual": 23648,
      "budget": null
     },
     "labour": {
-     "pct": 17.6,
+     "pct": 16.7,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.4,
+    "comms": 78.6,
     "training": 89.4
    },
    "Randwick": {
@@ -1228,16 +1228,16 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 19678,
+     "actual": 28909,
      "budget": null
     },
     "labour": {
-     "pct": 18.3,
+     "pct": 17.3,
      "budgetPct": null
     },
-    "policies": 91.0,
-    "comms": 56.1,
-    "training": 76.3
+    "policies": 93.4,
+    "comms": 58.5,
+    "training": 75.3
    },
    "Bondi Junction": {
     "hopperTemps": 21,
@@ -1245,15 +1245,15 @@
     "correctiveA": "none",
     "reviews": 1,
     "sales": {
-     "actual": 17370,
+     "actual": 26023,
      "budget": null
     },
     "labour": {
-     "pct": 16.8,
+     "pct": 16.1,
      "budgetPct": null
     },
     "policies": 98.5,
-    "comms": 64.3,
+    "comms": 64.8,
     "training": 81.1
    },
    "Lane Cove": {
@@ -1262,15 +1262,15 @@
     "correctiveA": "none",
     "reviews": 5,
     "sales": {
-     "actual": 14346,
+     "actual": 21374,
      "budget": null
     },
     "labour": {
-     "pct": 16.1,
+     "pct": 15.7,
      "budgetPct": null
     },
-    "policies": 95.6,
-    "comms": 66.7,
+    "policies": 96.2,
+    "comms": 68.3,
     "training": 82.6
    },
    "Double Bay": {
@@ -1279,15 +1279,15 @@
     "correctiveA": "none",
     "reviews": 4,
     "sales": {
-     "actual": 17983,
+     "actual": 27259,
      "budget": null
     },
     "labour": {
-     "pct": 17.5,
+     "pct": 15.8,
      "budgetPct": null
     },
     "policies": 97.6,
-    "comms": 57.6,
+    "comms": 59.6,
     "training": 73.6
    },
    "Chippendale": {
@@ -1296,15 +1296,15 @@
     "correctiveA": "none",
     "reviews": 23,
     "sales": {
-     "actual": 16640,
+     "actual": 23144,
      "budget": null
     },
     "labour": {
-     "pct": 21.8,
+     "pct": 19.6,
      "budgetPct": null
     },
-    "policies": 89.5,
-    "comms": 57.2,
+    "policies": 89.9,
+    "comms": 58.6,
     "training": 81.6
    },
    "Crows Nest": {
@@ -1313,16 +1313,16 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 18140,
+     "actual": 27087,
      "budget": null
     },
     "labour": {
-     "pct": 19.6,
+     "pct": 17.5,
      "budgetPct": null
     },
     "policies": 98.1,
-    "comms": 75.5,
-    "training": 88.2
+    "comms": 79.2,
+    "training": 89.4
    },
    "Fish Market": {
     "hopperTemps": 27,
@@ -1330,15 +1330,15 @@
     "correctiveA": "none",
     "reviews": 2,
     "sales": {
-     "actual": 9097,
+     "actual": 13535,
      "budget": null
     },
     "labour": {
-     "pct": 30.1,
+     "pct": 31.0,
      "budgetPct": null
     },
     "policies": 93.1,
-    "comms": 52.0,
+    "comms": 52.8,
     "training": 67.7
    },
    "Green Hills": {
@@ -1347,11 +1347,11 @@
     "correctiveA": "none",
     "reviews": 9,
     "sales": {
-     "actual": 24020,
+     "actual": 33653,
      "budget": null
     },
     "policies": 96.1,
-    "comms": 74.0,
+    "comms": 79.0,
     "training": 90.1
    }
   }
@@ -1366,8 +1366,8 @@
   ],
   "discountName": "Reusable 10% Off",
   "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-03",
-  "window": "30 Nov – 3 Dec",
+  "windowEnd": "2026-12-04",
+  "window": "30 Nov – 4 Dec",
   "totals": {
    "reusable": 0,
    "discounted": 0,
@@ -1604,8 +1604,8 @@
   ],
   "discountName": "Reusable 10% Off",
   "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-04",
-  "window": "30 Nov – 4 Dec",
+  "windowEnd": "2026-12-05",
+  "window": "30 Nov – 5 Dec",
   "totals": {
    "reusable": 0,
    "discounted": 0,
